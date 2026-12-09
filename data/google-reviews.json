@@ -1,0 +1,31 @@
+{
+  "placeName": "Consultorio Psicológico Feliz Horizonte",
+  "mapsUrl": "https://www.google.com/maps/place/Consultorio+Psicol%C3%B3gico+Feliz+Horizonte/@-12.2087481,-76.9377239,17z/data=!3m1!4b1!4m6!3m5!1s0xab85082ef3d58fb:0xabf6c226ed94cc58!8m2!3d-12.2087534!4d-76.935149!16s%2Fg%2F11xkhdl55d",
+  "rating": 5.0,
+  "ratingFormatted": "5.0",
+  "reviewCount": 44,
+  "updatedAt": "2026-12-08T19:00:00-05:00",
+  "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WeWNXaHROSE00VkVOdU5USXlZbEIyVmsxMmExRRAB",
+      "author": "Marysol Bernedo",
+      "stars": 5,
+      "time": "2 semanas atrás",
+      "text": "Excelente servicio!! Además crean un ambiente de calidez y empatía."
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkUGFISkJRVGRQY1dOSlUweE5aMEpYYm5sMk5WRRAB",
+      "author": "Adil Paquiyauri Espinoza",
+      "stars": 5,
+      "time": "Hace un mes",
+      "text": "Muy agradecido con el consultorio Horizonte Feliz en especial con la psicóloga Cintya que está ayudando mucho a mi hermano en su proceso de superación y el avance es muy notorio, gracias por su atención profesional y empática."
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25GcmRHcFdiREpzVEVkWk5rMVNlSFJTZG5ONWRsRRAB",
+      "author": "RENZO ZACARIAS OSCCO MONTES",
+      "stars": 5,
+      "time": "Hace un mes",
+      "text": "Mi experiencia con la psicóloga Cintya ha sido muy buena. Me ayuda y me sigue ayudando a mejorar cómo percibo mi entorno."
+    }
+  ]
+}
