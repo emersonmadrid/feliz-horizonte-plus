@@ -4,8 +4,22 @@
   "rating": 5,
   "ratingFormatted": "5.0",
   "reviewCount": 44,
-  "updatedAt": "2026-12-09T00:01:24.676Z",
+  "updatedAt": "2026-12-11T04:03:05.426Z",
   "reviews": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WbU0wbDJWbVZ6VkVKdGJETmpWWHByUW5wSFRrRRAB",
+      "author": "abel madrid",
+      "stars": 5,
+      "time": "Hace 5 días",
+      "text": "Una excelente experiencia en el Consultorio Psicológico Feliz Horizonte. Desde el primer contacto se siente un trato humano, respetuoso y muy profesional. La atención es clara que realmente ayudan en el día a día.\nTotalmente recomendado."
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxWk5pMHdTVlkyVFU5TWJrSmZXR3RIVlVRM2VFRRAB",
+      "author": "Karen RG",
+      "stars": 5,
+      "time": "Hace 5 días",
+      "text": "Valoro mucho la forma en que me orienta y me ayuda a descubrir herramientas para afrontar diferentes situaciones. Cada sesión me deja algo positivo para reflexionar."
+    },
     {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkUGFISkJRVGRQY1dOSlUweE5aMEpYYm5sMk5WRRAB",
       "author": "Adil Paquiyauri Espinoza",
