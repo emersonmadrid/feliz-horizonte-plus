@@ -3,21 +3,14 @@
   "mapsUrl": "https://www.google.com/maps/place/Consultorio+Psicol%C3%B3gico+Feliz+Horizonte/@-12.2087481,-76.9377239,17z/data=!3m1!4b1!4m6!3m5!1s0xab85082ef3d58fb:0xabf6c226ed94cc58!8m2!3d-12.2087534!4d-76.935149!16s%2Fg%2F11xkhdl55d",
   "rating": 5,
   "ratingFormatted": "5.0",
-  "reviewCount": 44,
-  "updatedAt": "2026-12-12T03:55:11.010Z",
+  "reviewCount": 43,
+  "updatedAt": "2026-12-13T02:32:14.224Z",
   "reviews": [
-    {
-      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WbU0wbDJWbVZ6VkVKdGJETmpWWHByUW5wSFRrRRAB",
-      "author": "abel madrid",
-      "stars": 5,
-      "time": "Hace 6 días",
-      "text": "Una excelente experiencia en el Consultorio Psicológico Feliz Horizonte. Desde el primer contacto se siente un trato humano, respetuoso y muy profesional. La atención es clara que realmente ayudan en el día a día.\nTotalmente recomendado."
-    },
     {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2sxWk5pMHdTVlkyVFU5TWJrSmZXR3RIVlVRM2VFRRAB",
       "author": "Karen RG",
       "stars": 5,
-      "time": "Hace 6 días",
+      "time": "una semana atrás",
       "text": "Valoro mucho la forma en que me orienta y me ayuda a descubrir herramientas para afrontar diferentes situaciones. Cada sesión me deja algo positivo para reflexionar."
     },
     {
@@ -33,6 +26,13 @@
       "stars": 5,
       "time": "Hace un mes",
       "text": "Mi experiencia con la psicóloga Cintya ha sido muy buena. Me ayuda y me sigue ayudando a mejorar cómo percibo mi entorno. 👍🏼…"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25WbU0wbDJWbVZ6VkVKdGJETmpWWHByUW5wSFRrRRAB",
+      "author": "abel madrid",
+      "stars": 5,
+      "time": "Hace 6 días",
+      "text": "Una excelente experiencia en el Consultorio Psicológico Feliz Horizonte. Desde el primer contacto se siente un trato humano, respetuoso y muy profesional. La atención es clara que realmente ayudan en el día a día.\nTotalmente recomendado."
     },
     {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT25WeWNXaHROSE00VkVOdU5USXlZbEIyVmsxMmExRRAB",
